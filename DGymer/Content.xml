@@ -675,8 +675,10 @@
 	<Package name="fs24-climax-airrace-redbull-spielberg" active="Activated"/>
 	<Package name="communityfs24-condor flugdienst a320-214 d-aict jk" active="Activated"/>
 	<Package name="communityfs20-custombuildssim-airport-letl-teruel" active="Activated"/>
+	<Package name="communityfs20-cy-airport-zutf-chengdu" active="Activated" priority="101"/>
 	<Package name="communityfs20-davecoop-egnv-teeside06" active="Activated"/>
 	<Package name="communityfs20-despamods-kslc-custom" active="Activated"/>
+	<Package name="communityfs20-dhruvs17-airport-vidp-delhi" active="Activated" priority="101"/>
 	<Package name="communityfs24-diap-felix-houphouet-boigny" active="Activated"/>
 	<Package name="communityfs20-doha-airport-scenery" active="Activated"/>
 	<Package name="communityfs20-domtom69-lfll-saintexupery-twr" active="Activated"/>
@@ -1425,11 +1427,12 @@
 	<Package name="communityfs24-mtscenerydesign-shenyang-aerial" active="Activated"/>
 	<Package name="communityfs20-mvasims-airport-katl-atlanta" active="Activated"/>
 	<Package name="communityfs24-navigraph-nav-base" active="Activated"/>
-	<Package name="communityfs24-navigraph-nav-jepp" active="Activated"/>
+	<Package name="communityfs24-navigraph-nav-jepp" active="Activated" priority="999"/>
 	<Package name="communityfs24-nevermind1982-airport-eddk-cologne-bonn" active="Activated" priority="101"/>
 	<Package name="communityfs20-nzch-christchurch-intl" active="Activated"/>
 	<Package name="communityfs20-phoenixscenery-airport-zutf-chengdu" active="Activated"/>
 	<Package name="communityfs20-pparker-airport-vogo-dabolim" active="Activated"/>
+	<Package name="communityfs20-projectraven-airport-wall-balikpapan" active="Activated" priority="101"/>
 	<Package name="communityfs24-rafz-livery-a320-cfm-tcx-gdhrg" active="Activated"/>
 	<Package name="communityfs24-rafz-livery-a320-iae-tcw-ootcr" active="Activated"/>
 	<Package name="communityfs20-rahulc-airport-veay-ayodhya" active="Activated"/>
