@@ -1,6 +1,6 @@
 Version 66
 {Video
-	Adapter "NVIDIA GeForce RTX 3060"
+	Adapter "AMD Radeon RX 9060 XT"
 	Monitor 0
 	Windowed 1
 	FullscreenBorderless 1
@@ -9,11 +9,11 @@ Version 66
 	FullScreenResolution 1920 1080
 	PosX 0
 	PosY 0
-	AntiAliasing DLSS
+	AntiAliasing TAA
 	DLSSMode DLAA
 	Reflex BOOST
 	FSRMode BALANCED
-	FrameGeneration FSRFG
+	FrameGeneration NONE
 	NBFramesToGenerate 1
 	PrimaryScaling 1.000000
 	SecondaryScaling 1.000000
@@ -38,7 +38,7 @@ Version 66
 	ExposureBiasVR 0.000000
 	DynamicSettingsVR 1
 	TargetFrameRateVR 60
-	VSync 0
+	VSync 1
 	HDR10 0
 	IntelMessageBoxDisplayed 0
 	CurrentGPUDriverVersion 0.0.0
@@ -59,7 +59,7 @@ Version 66
 	}
 	{OffscreenTerrainPreCaching
 		Enabled 1
-		Quality 3
+		Quality 2
 	}
 	{ObjectsLoD
 		LoDFactor 1.250000
@@ -75,11 +75,11 @@ Version 66
 	}
 	{HeightFieldShadows
 		Enabled 1
-		Size 128
+		Size 256
 	}
 	{ContactShadows
 		Enabled 1
-		Quality 1
+		Quality 0
 	}
 	{Water
 		FFTSize 128
@@ -90,7 +90,7 @@ Version 66
 	}
 	{VolumetricLights
 		Enabled 1
-		Quality 1
+		Quality 0
 	}
 	{RaytracedShadows
 		Enabled 0
@@ -101,7 +101,7 @@ Version 66
 	{SSR
 		Enabled 1
 		HalfRes 0
-		Quality 2
+		Quality 1
 	}
 	{WindShield
 		Quality 1
@@ -127,33 +127,33 @@ Version 66
 	}
 	{Procedural
 		TreesQuality 0
-		PlantsQuality 0
+		PlantsQuality -1
 		RocksQuality -1
 		GrassQuality -1
 	}
 	{Characters
-		Quantity 1
+		Quantity 0
 		Quality 0
-		Variety 1
+		Variety 0
 	}
 	{Traffic
-		AircraftTrafficQuantity 3
-		AircraftTrafficVariety 3
-		AirportsServicesQuantity 1
-		AirportsServicesVariety 1
+		AircraftTrafficQuantity 1
+		AircraftTrafficVariety 2
+		AirportsServicesQuantity -1
+		AirportsServicesVariety 0
 		ParkedAircraftQuantity -1
-		ParkedAircraftVariety 3
-		RoadQuality 1
+		ParkedAircraftVariety 0
+		RoadQuality 0
 		SeaQuality 1
 	}
 	{Fauna
-		Quantity 1
+		Quantity -1
 	}
 	{GlassCockpitsRefreshRate
-		Quality 2
+		Quality 0
 	}
 	{Seatbelts
-		Enabled 1
+		Enabled 0
 	}
 	{Particles
 		Quality 0
@@ -273,4 +273,4 @@ Version 66
 		Quality 0
 	}
 }
-InstalledPackagesPath "C:\Users\micro\AppData\Local\Packages\Microsoft.Limitless_8wekyb3d8bbwe\LocalCache\Packages"
+InstalledPackagesPath "D:\MSFS2024"
